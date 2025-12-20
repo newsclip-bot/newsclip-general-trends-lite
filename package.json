@@ -1,0 +1,11 @@
+{
+  "name": "newsclip-general-trends-lite",
+  "version": "0.1.0",
+  "description": "Simple keyword frequency scan (best-effort) for a category page.",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
